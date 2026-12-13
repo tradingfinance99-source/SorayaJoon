@@ -15,20 +15,20 @@ var config = new ConfigurationBuilder()
     .Build();
 
 // تنظیمات تلگرام
-var botToken = config["Bot:Token"]
+var botToken = config["9081526275:AAHZAzkf_8NDharDMAWnTL0AC4hzwpyiB3Q"]
     ?? throw new Exception("Bot Token not found!");
 
 // تنظیمات هوش مصنوعی
-var aiKey = config["Ai:ApiKey"]
+var aiKey = config["thk_live_0xq1iKDP1iN0MAB_rJAzmXXHCP9oSDfvyVOfzfXiPEV6T77_gboyN_VWwZFkmNvA"]
     ?? throw new Exception("AI API Key not found!");
 
-var baseUrl = config["Ai:BaseUrl"]
+var baseUrl = config["https://tokenharbor.ai/v1"]
     ?? throw new Exception("AI BaseUrl not found!");
 
-var model = config["Ai:Model"]
+var model = config["deepseek-v4-flash:free"]
     ?? throw new Exception("AI Model not found!");
 
-var systemPrompt = config["Ai:SystemPrompt"]
+var systemPrompt = config["https://tokenharbor.ai/v1"]
     ?? throw new Exception("System Prompt not found!");
 
 // ساخت کلاینت تلگرام
